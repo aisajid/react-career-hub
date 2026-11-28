@@ -6,8 +6,8 @@ import chipImg from '../../assets/icons/chip.png';
 const CategoryList = () => {
     return (
        <div className='container mx-auto text-center mb-32'>
-                       <h3 className='text-5xl font-extrabold mb-4'>Job Category List</h3>
-                       <p className='text-[#757575] font-medium mb-8'>Explore thousands of job opportunities with all the information you need. Its your future</p>
+                       <h3 className='text-4xl md:text-5xl font-extrabold mb-4'>Job Category List</h3>
+                       <p className='text-[#757575] font-medium mb-8 whitespace-break-spaces'>Explore thousands of job opportunities with all the information you need. Its your future</p>
        
        
                        {/* card container */}

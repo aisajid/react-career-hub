@@ -27,6 +27,7 @@ let router = createBrowserRouter([
       {
         path: "/applied",
         Component: AppliedJobs,
+        loader: ()=> fetch('../jobs.json'), //warning: only load data you need. do not load All the data.
       },
       {
         path: "/jobs/:id",

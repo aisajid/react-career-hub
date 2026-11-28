@@ -1,3 +1,4 @@
+import { ToastContainer, toast } from 'react-toastify';
 import moneyIcon from '../../assets/icons/money.png';
 import phoneIcon from '../../assets/icons/phone.png';
 import emailIcon from '../../assets/icons/email.png';
@@ -6,15 +7,25 @@ import calenderIcon from '../../assets/icons/calendar.png';
 import bgLeft from '../../assets/images/bg1.png';
 import bgRight from '../../assets/images/bg2.png';
 import { useLoaderData, useParams } from 'react-router';
+import { saveJobApplication } from '../../utility/localStorage';
 
 const JobDetails = () => {
+
     const jobs = useLoaderData();
     const { id } = useParams();
 
-    const job = jobs.find(job => job.id === parseInt(id));
+    const parseId = parseInt(id);
+
+    const job = jobs.find(job => job.id === parseId );
     console.log(job);
     const { job_description, job_responsibility, educational_requirements, contact_information, experiences, salary, job_title } = job;
     const { address, email, phone } = contact_information;
+
+
+    const handleApplyJob =() =>{
+        toast("You have applied successfully")
+        saveJobApplication(parseId);
+    }
 
     return (
         <div className=''>
@@ -24,7 +35,7 @@ const JobDetails = () => {
 
 
 
-                <h2 className="text-8 font-extrabold">
+                <h2 className="text-3xl font-extrabold">
                     Job Details
                 </h2>
 
@@ -71,12 +82,12 @@ const JobDetails = () => {
 
                     </div>
 
-                    <button className='btn text-white text-lg font-extrabold rounded-lg bg-linear-to-r from-[#7E90FE] to-[#9873FF] py-7 w-full mt-6'>Apply Now</button>
+                    <button onClick={handleApplyJob} className='btn text-white text-lg font-extrabold rounded-lg bg-linear-to-r from-[#7E90FE] to-[#9873FF] py-7 w-full mt-6'>Apply Now</button>
 
 
                 </div>
             </div>
-
+            <ToastContainer />
         </div>
     );
 };

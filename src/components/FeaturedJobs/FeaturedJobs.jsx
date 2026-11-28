@@ -23,12 +23,12 @@ const FeaturedJobs = () => {
 
 
     return (
-        <div className='container mx-auto text-center mb-32'>
-                <h3 className='text-5xl font-extrabold mb-4'>Featured Jobs: {jobs.length}</h3>
-                <p className='text-[#757575] font-medium mb-8'>Explore thousands of job opportunities with all the information you need. Its your future</p>
+        <div className='container mx-auto text-center mb-32 px-1'>
+                <h3 className='text-4xl md:text-5xl font-extrabold mb-4'>Featured Jobs: {jobs.length}</h3>
+                <p className='text-[#757575] font-medium mb-8 whitespace-pre-wrap'>Explore thousands of job opportunities with all the information you need. Its your future</p>
 
                 {/* card container */}
-                <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
+                <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mx-2'>
 
 
                     {

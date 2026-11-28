@@ -23,7 +23,7 @@ const Header = () => {
                        {links}
                     </ul>
                 </div>
-                <a className="btn btn-ghost text-3xl font-extrabold">Career Hub</a>
+                <a className="btn btn-ghost text-2xl md:text-3xl font-extrabold">Career Hub</a>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
@@ -31,7 +31,7 @@ const Header = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <button className='btn text-white text-lg font-extrabold rounded-lg bg-linear-to-r from-[#7E90FE] to-[#9873FF] p-7'>Start Apply</button>
+                <button className='btn text-white text-sm md:text-lg font-extrabold rounded-lg bg-linear-to-r from-[#7E90FE] to-[#9873FF] p-4 md:p-7'>Start Apply</button>
             </div>
         </div>
        </div>
