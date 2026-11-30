@@ -8,6 +8,7 @@ import bgLeft from '../../assets/images/bg1.png';
 import bgRight from '../../assets/images/bg2.png';
 import { useLoaderData, useParams } from 'react-router';
 import { saveJobApplication } from '../../utility/localStorage';
+import { Helmet, HelmetData } from 'react-helmet-async';
 
 const JobDetails = () => {
 
@@ -29,6 +30,9 @@ const JobDetails = () => {
 
     return (
         <div className=''>
+            <Helmet>
+                <title>Career Hub | Job Details</title>
+            </Helmet>
             <div className="py-32 bg-linear-to-r from-[#faf7ff] to-[#9873FF0D] mb-20 text-center relative">
                 <img src={bgLeft} alt="" className='w-40 md:w-64 absolute bottom-0 left-0' />
                 <img src={bgRight} alt="" className='w-40 md:w-64 absolute -top-20 right-0' />

@@ -6,6 +6,7 @@ import salaryImg from '../../assets/icons/money.png';
 import { useState } from 'react';
 import { getStoredJobApplication } from '../../utility/localStorage';
 import { MdOutlineArrowDropDown } from "react-icons/md";
+import { Helmet } from 'react-helmet-async';
 
 
 const AppliedJobs = () => {
@@ -44,6 +45,9 @@ const AppliedJobs = () => {
 
     return (
         <div>
+            <Helmet>
+                <title>Career Hub | Applied JObs</title>
+            </Helmet>
             <div className="py-32 bg-linear-to-r from-[#faf7ff] to-[#9873FF0D] mb-20 text-center relative">
                 <img src={bgLeft} alt="" className='w-40 md:w-64 absolute bottom-0 left-0' />
                 <img src={bgRight} alt="" className='w-40 md:w-64 absolute -top-20 right-0' />

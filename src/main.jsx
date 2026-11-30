@@ -12,6 +12,7 @@ import { StrictMode } from 'react';
 import AppliedJobs from './components/AppliedJobs/AppliedJobs';
 import ErrorPage from './components/Errorpage/Errorpage';
 import JobDetails from './components/JobDetails/JobDetails';
+import { HelmetProvider } from 'react-helmet-async';
 
 
 let router = createBrowserRouter([
@@ -42,6 +43,8 @@ let router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-     <RouterProvider router={router} />,
+     <HelmetProvider>
+      <RouterProvider router={router} />
+     </HelmetProvider>
   </StrictMode>,
 )
